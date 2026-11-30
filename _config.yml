@@ -1,0 +1,20 @@
+# Website settings
+title: "Suliman Belal, PhD"
+description: "Data Science, Machine Learning and Applied AI"
+url: "https://sulimanyb.github.io"
+baseurl: ""
+
+# Theme settings
+remote_theme: "mmistakes/minimal-mistakes"
+minimal_mistakes_skin: "default"
+
+# Required plugins
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+# Author profile
+author:
+  name: "Suliman Belal, PhD"
+  bio: "Data Scientist | Machine Learning | Applied AI"
+  location: "United Kingdom"
