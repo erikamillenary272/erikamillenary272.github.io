@@ -36,3 +36,18 @@ author:
 # Include custom pages
 include:
   - _pages
+
+# Project collection
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Default project settings
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single
+      author_profile: true
