@@ -18,3 +18,7 @@ author:
   name: "Suliman Belal, PhD"
   bio: "Data Scientist | Machine Learning | Applied AI"
   location: "United Kingdom"
+
+# Include custom pages
+include:
+  - _pages
