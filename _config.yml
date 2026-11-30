@@ -16,8 +16,22 @@ plugins:
 # Author profile
 author:
   name: "Suliman Belal, PhD"
+  avatar: "/assets/images/profile.jpg"
   bio: "Data Scientist | Machine Learning | Applied AI"
   location: "United Kingdom"
+
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/sulimanYB"
+
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/suliman-belal"
+
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:Suliman.Y.Belal@gmail.com"
 
 # Include custom pages
 include:
