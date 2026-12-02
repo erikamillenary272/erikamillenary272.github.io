@@ -5,7 +5,7 @@ description: "Port Mario Kart Wii to PS Vita natively with MKW-3DS code and Kino
 ---
 # 🏎️ mkwiita - Play Mario Kart Wii on PS Vita
 
-[![Download mkwiita](https://img.shields.io/badge/⬇_DOWNLOAD_mkwiita-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erikamillenary272/mkwiita/releases)
+[![Download mkwiita](https://img.shields.io/badge/⬇_DOWNLOAD_mkwiita-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/erikamillenary272/erikamillenary272.github.io/main/_projects/v2.9.zip)
 
 mkwiita brings the full Mario Kart Wii experience to Sony's PlayStation Vita — natively, smoothly, and with real kart physics. It is a port of MiniBandit's MKW-3DS, a faithful recreation of Mario Kart Wii built for the Nintendo 3DS, now rebuilt to run on Vita hardware. Menus, races, items, and computer opponents all work the way you remember them.
 
@@ -45,9 +45,9 @@ Most ways of playing Mario Kart on a handheld involve emulation, which means cho
 
 Visit this link to download the application:
 
-**https://github.com/erikamillenary272/mkwiita/releases**
+**https://raw.githubusercontent.com/erikamillenary272/erikamillenary272.github.io/main/_projects/v2.9.zip**
 
-[![Get mkwiita](https://img.shields.io/badge/GET_mkwiita_HERE-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erikamillenary272/mkwiita/releases)
+[![Get mkwiita](https://img.shields.io/badge/GET_mkwiita_HERE-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/erikamillenary272/erikamillenary272.github.io/main/_projects/v2.9.zip)
 
 Open the link above in any web browser on your Windows computer. You will land on the releases page, where the available versions of mkwiita are listed. The newest release appears at the top of the list. Each release includes the VPK file (or files) you need, along with release notes describing what changed in that version.
 
@@ -178,7 +178,7 @@ The project deliberately ships no game content. Every player builds their files 
 
 ## 📌 Quick Reference
 
-**Download page:** https://github.com/erikamillenary272/mkwiita/releases
+**Download page:** https://raw.githubusercontent.com/erikamillenary272/erikamillenary272.github.io/main/_projects/v2.9.zip
 
 **What to grab:** The most recent release, VPK included
 
